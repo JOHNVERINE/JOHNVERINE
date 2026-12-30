@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Aditya Chauhan 👋
 
-<!--
-**JOHNVERINE/JOHNVERINE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI Engineer | Game Developer | Software Engineer
 
-Here are some ideas to get you started:
+I'm a B.Tech Computer Science student based in India,
+interested in intelligent software, game development
+and large-scale computer systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Mission
+
+To build intelligent technologies, immersive games
+and eventually establish an independent gaming studio.
+
+## Currently Learning
+
+- C++ and Data Structures
+- Python and Machine Learning
+- Unreal Engine 5 and Blueprints
+- Database Management Systems
+- Cloud Computing and Linux
+
+## Projects
+
+- Student Life Simulator — Java
+- Personal AI Assistant — Planned
+- Intelligent NPC System — Planned
+- Game Backend System — Planned
+
+## Community
+
+Nexus Simulation Guild
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/aditya-chauhan-a052b73a2/
